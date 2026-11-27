@@ -1,0 +1,18 @@
+# Зависимости и артефакты
+node_modules/
+.pnpm-store/
+backend/libs/
+.venv/
+__pycache__/
+*.pyc
+dist/
+
+# Загруженные пользователем файлы (создаются в рантайме)
+backend/uploads/originals/*
+backend/uploads/thumbnails/*
+!backend/uploads/originals/.gitkeep
+!backend/uploads/thumbnails/.gitkeep
+
+# Тестовые данные и локальные логи
+testdata/
+*.log
